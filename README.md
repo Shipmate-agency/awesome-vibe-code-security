@@ -27,6 +27,7 @@ Maintained by **[Shipmate](https://shipmate.agency)** (`hello@shipmate.agency`),
 ---
 
 ## Pre-Launch Scanners & MCP Tools
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local production-hygiene gate that scans diffs for secrets, blocks destructive commands and scores AI-written test quality before merge.
 - [Semgrep](https://github.com/semgrep/semgrep) - Fast static analysis with strong JS/TS/React/Python security rulesets.
 - [Gitleaks](https://github.com/gitleaks/gitleaks) - Secret scanner for Git repos, pre-commit hooks, and CI pipelines.
 - [TruffleHog](https://github.com/trufflesecurity/trufflehog) - Finds and verifies live leaked credentials across repos and history.
