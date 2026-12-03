@@ -34,6 +34,7 @@ Maintained by **[Shipmate](https://shipmate.agency)** (`hello@shipmate.agency`),
 - [Nuclei](https://github.com/projectdiscovery/nuclei) - Template-based vulnerability scanner for authorized staging/production testing.
 - [ZAP](https://github.com/zaproxy/zaproxy) - Open-source dynamic web application scanner (DAST), formerly OWASP ZAP.
 - [Snyk Agent Scan](https://github.com/snyk/agent-scan) - Scans installed MCP servers and agent skills for prompt injection and tool poisoning risks (formerly Invariant Labs' mcp-scan; sends tool descriptions to a remote analysis API).
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Zero-config CLI and MCP server for production hygiene checks (secrets, forbidden patterns, lint/typecheck/tests, accessibility) before code ships.
 - [ShipReady](https://github.com/Shipmate-agency/shipready) - Zero-dependency CLI & GitHub Action checking Supabase RLS, exposed secrets, Stripe webhooks, and security headers (Shipmate).
 - [ShipReady MCP](https://github.com/Shipmate-agency/shipready-mcp) - Local stdio MCP server bringing pre-launch security checks into Cursor, Claude Code, and Windsurf (Shipmate).
 
