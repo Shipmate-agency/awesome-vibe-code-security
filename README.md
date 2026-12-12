@@ -59,6 +59,7 @@ Maintained by **[Shipmate](https://shipmate.agency)** (`hello@shipmate.agency`),
 - [CVE-2025-29927 Next.js Middleware Bypass](https://github.com/advisories/GHSA-f82v-jwr5-mffw) - Advisory for the `x-middleware-subrequest` authorization bypass and the patched versions.
 - [Vercel Firewall & Rate Limiting](https://vercel.com/docs/vercel-firewall) - Edge WAF and per-IP/route rate limits for Next.js apps.
 - [Cloudflare Turnstile](https://developers.cloudflare.com/turnstile/) - Free CAPTCHA alternative for bot protection on signup and login forms.
+- [TrustCaptcha CAPTCHA for Next.js](https://docs.trustcomponent.com/captcha/frameworks/nextjs/) - Shows how to verify CAPTCHA tokens before processing a form in an App Router Route Handler or Server Action.
 - [Next.js Server Actions Are Public Endpoints](https://shipmate.agency/articles/nextjs-server-actions-are-public-endpoints) - Why every `"use server"` function needs explicit session and ownership checks (Shipmate).
 
 ## Stripe & Billing Webhook Security
