@@ -41,6 +41,7 @@ Maintained by **[Shipmate](https://shipmate.agency)** (`hello@shipmate.agency`),
 - [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) - Community directory of `.cursorrules` files across frameworks.
 - [OWASP Developer Guide](https://devguide.owasp.org/) - Secure development guidance and checklists; now home to the archived Secure Coding Practices Quick Reference.
 - [OpenSSF Security-Focused Guide for AI Code Assistant Instructions](https://best.openssf.org/Security-Focused-Guide-for-AI-Code-Assistant-Instructions) - Guidance on writing security instructions for AI coding assistants.
+- [Gadriel](https://gadriel.ai/code-security) - Local security harness that checks code as Cursor, Claude Code or Copilot writes it (SAST, secrets, dependencies, IaC) and feeds fixes back; free for individual developers.
 - [ShipReady rules for Cursor & Claude Code](https://github.com/Shipmate-agency/shipready-mcp#included-ide-guardrails) - Drop-in `.cursorrules`, `rules/*.mdc` and `CLAUDE.md` instructions asking the assistant to keep RLS on, verify Stripe webhooks, check auth in Server Actions, and cap AI tokens (Shipmate).
 
 ## Supabase & PostgreSQL RLS Hardening
