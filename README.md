@@ -88,6 +88,7 @@ Maintained by **[Shipmate](https://shipmate.agency)** (`hello@shipmate.agency`),
 
 ## Secrets, Dependencies & Headers
 - [MDN HTTP Observatory](https://developer.mozilla.org/en-US/observatory) - Free scanner that grades a site's HTTP security headers and cookie settings.
+- [es-chromium web scan](https://eyalsec.com/tools/es-chromium) - Free scan that shows where data from the URL reaches HTML or script (DOM XSS) and lists the page's security headers.
 - [OSV-Scanner](https://github.com/google/osv-scanner) - Google's open-source dependency vulnerability scanner backed by OSV.dev.
 - [Socket.dev](https://socket.dev/) - Supply-chain security analysis for npm and PyPI packages.
 - [Dependabot](https://docs.github.com/en/code-security/concepts/supply-chain-security/dependabot-alerts) - GitHub's built-in alerts and update PRs for vulnerable dependencies.
