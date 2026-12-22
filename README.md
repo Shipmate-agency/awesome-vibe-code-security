@@ -34,6 +34,7 @@ Maintained by **[Shipmate](https://shipmate.agency)** (`hello@shipmate.agency`),
 - [Nuclei](https://github.com/projectdiscovery/nuclei) - Template-based vulnerability scanner for authorized staging/production testing.
 - [ZAP](https://github.com/zaproxy/zaproxy) - Open-source dynamic web application scanner (DAST), formerly OWASP ZAP.
 - [Snyk Agent Scan](https://github.com/snyk/agent-scan) - Scans installed MCP servers and agent skills for prompt injection and tool poisoning risks (formerly Invariant Labs' mcp-scan; sends tool descriptions to a remote analysis API).
+- [PatchLabs CLI](https://github.com/manra399/patchlabs-cli) - Free, open-source (Apache-2.0) scanner for Supabase/Lovable apps: flags RLS gaps, exposed keys, risky AI-written code and vulnerable dependencies from your repo.
 - [ShipReady](https://github.com/Shipmate-agency/shipready) - Zero-dependency CLI & GitHub Action checking Supabase RLS, exposed secrets, Stripe webhooks, and security headers (Shipmate).
 - [ShipReady MCP](https://github.com/Shipmate-agency/shipready-mcp) - Local stdio MCP server bringing pre-launch security checks into Cursor, Claude Code, and Windsurf (Shipmate).
 
@@ -48,6 +49,7 @@ Maintained by **[Shipmate](https://shipmate.agency)** (`hello@shipmate.agency`),
 - [Supabase Security Advisor](https://supabase.com/docs/guides/observability/advisors) - Built-in dashboard linter that flags issues such as `rls_disabled_in_public` and `security_definer_view`.
 - [Splinter](https://github.com/supabase/splinter) - The open-source SQL lints behind Supabase's Security and Performance Advisors.
 - [Supabase Database Testing](https://supabase.com/docs/guides/database/testing) - Official guide to testing database code and RLS policies with pgTAP.
+- [Supabase RLS Labs](https://github.com/manra399/supabase-rls-labs) - Reproducible Docker labs (MIT) showing common Supabase/Lovable RLS errors, the AI quick fixes that leak data, and a tested safe fix.
 - [Supabase RLS Audit Pack](https://github.com/Shipmate-agency/supabase-rls-audit-pack) - Single read-only SQL query listing public tables missing RLS, `USING (true)` write policies, and `SECURITY DEFINER` views (Shipmate).
 - [Two-Account Supabase RLS Isolation Test](https://shipmate.agency/articles/supabase-rls-two-account-test) - How to verify tenant boundaries using two separate logins instead of trusting static checks (Shipmate).
 - [Fix `rls_disabled_in_public` & `security_definer_view`](https://shipmate.agency/articles/supabase-rls-disabled-in-public-fix) - Exact PostgreSQL 15+ SQL fixes (Shipmate).
