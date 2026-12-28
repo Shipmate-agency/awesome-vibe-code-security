@@ -48,6 +48,7 @@ Maintained by **[Shipmate](https://shipmate.agency)** (`hello@shipmate.agency`),
 - [Supabase Security Advisor](https://supabase.com/docs/guides/observability/advisors) - Built-in dashboard linter that flags issues such as `rls_disabled_in_public` and `security_definer_view`.
 - [Splinter](https://github.com/supabase/splinter) - The open-source SQL lints behind Supabase's Security and Performance Advisors.
 - [Supabase Database Testing](https://supabase.com/docs/guides/database/testing) - Official guide to testing database code and RLS policies with pgTAP.
+- [MondayMedic Supabase RLS checker](https://mondaymedic.com/tools/supabase-rls-checker) - Free browser check of a pasted Supabase migration, schema dump, or `pg_policies` output for `public` tables with row level security off, `using (true)` policies, views without `security_invoker`, and policies that read their own table; the SQL stays in the browser, and it is not a full security audit.
 - [Supabase RLS Audit Pack](https://github.com/Shipmate-agency/supabase-rls-audit-pack) - Single read-only SQL query listing public tables missing RLS, `USING (true)` write policies, and `SECURITY DEFINER` views (Shipmate).
 - [Two-Account Supabase RLS Isolation Test](https://shipmate.agency/articles/supabase-rls-two-account-test) - How to verify tenant boundaries using two separate logins instead of trusting static checks (Shipmate).
 - [Fix `rls_disabled_in_public` & `security_definer_view`](https://shipmate.agency/articles/supabase-rls-disabled-in-public-fix) - Exact PostgreSQL 15+ SQL fixes (Shipmate).
